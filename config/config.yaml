@@ -1,0 +1,31 @@
+env: qa
+execution: browserstack   # local / browserstack
+platform: android         # android / ios
+
+app:
+  latest: true
+
+browserstack:
+  url: https://hub.browserstack.com/wd/hub
+  username: xyz
+  access_key: xyz
+
+local:
+  url: http://127.0.0.1:4723
+
+environments:
+  qa:
+    android:
+      deviceName: Google Pixel 7
+      platformVersion: "13.0"
+      app: bs://xyz
+    ios:
+      deviceName: iPhone 14
+      platformVersion: "16"
+      app: bs://xyz
+
+  staging:
+    android:
+      deviceName: Samsung Galaxy S22
+      platformVersion: "12.0"
+      app: bs://xyz

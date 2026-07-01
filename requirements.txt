@@ -1,0 +1,10 @@
+# pytest --env=staging --platform=android --execution=br
+
+
+Appium-Python-Client==5.2.4
+selenium==4.34.2
+pytest==8.4.1
+PyYAML==6.0.2
+webdriver-manager==4.0.2
+requests==2.32.4
+python-dotenv==1.1.1
